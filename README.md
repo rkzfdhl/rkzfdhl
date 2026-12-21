@@ -1,5 +1,6 @@
+###
 <div data-importer="image" align="center">
-  <img data-importer="image" height="180" src="./img/bGgsc5mWoryfgKBx1u.webp"  />
+  <img data-importer="image" height="200" src="./img/bGgsc5mWoryfgKBx1u.webp"  />
 </div>
 
 ###
@@ -69,6 +70,10 @@
 <div data-importer="stats" align="center">
   <img src="https://streak-stats.demolab.com?user=rkzfdhl&locale=en&mode=daily&theme=dark&hide_border=false&border_radius=5&order=3" height="220" alt="streak graph"  />
 </div>
+
+###
+
+![Spotify recently played](https://spotify-recently-played.jeffreyca.workers.dev/svg?user=jykpk66kc7ejihqnqxn8sfdx2&count=1)
 
 ###
 
