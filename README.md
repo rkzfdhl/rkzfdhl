@@ -12,7 +12,7 @@
 ###
 
 <div data-importer="socials" align="center">
-  <a href="https://mailto:r.fadhliabraruz@gmail.com" target="_blank">
+  <a href="mailto:r.fadhliabraruz@gmail.com" target="_blank">
     <img src="https://img.shields.io/static/v1?message=Gmail&logo=gmail&label=&color=D14836&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="gmail logo"  />
   </a>
   <a href="https://www.linkedin.com/in/rikza-fadhli-abraruz/" target="_blank">
@@ -75,6 +75,6 @@
 
 ###
 
-<img data-importer="snake" src="./workflows/snake.yml" alt="Snake animation" />
+<img data-importer="snake" src="https://raw.githubusercontent.com/rkzfdhl/rkzfdhl/snake-output/snake.svg" alt="Snake animation" />
 
 ###
