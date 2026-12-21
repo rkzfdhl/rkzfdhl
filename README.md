@@ -12,7 +12,7 @@
 ###
 
 <div data-importer="socials" align="center">
-  <a href="mailto:r.fadhliabraruz@gmail.com" target="_blank">
+  <a href="https://mail.google.com/mail/?view=cm&fs=1&to=r.fadhliabraruz@gmail.com&su=Hello!&body=Message%..." target="_blank">
     <img src="https://img.shields.io/static/v1?message=Gmail&logo=gmail&label=&color=D14836&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="gmail logo"  />
   </a>
   <a href="https://www.linkedin.com/in/rikza-fadhli-abraruz/" target="_blank">
