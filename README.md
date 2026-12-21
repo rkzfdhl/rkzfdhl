@@ -73,7 +73,11 @@
 
 ###
 
-![Spotify recently played](https://spotify-recently-played.jeffreyca.workers.dev/svg?user=jykpk66kc7ejihqnqxn8sfdx2&count=1)
+<div data-importer="music" align="center">
+    <a href="https://open.spotify.com/user/rkzfdhl">
+    <img src="https://spotify-recently-played.jeffreyca.workers.dev/svg?user=jykpk66kc7ejihqnqxn8sfdx2&count=1" alt="Spotify Recently Played" />
+    </a>
+</div>
 
 ###
 
