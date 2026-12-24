@@ -36,7 +36,7 @@
 
 ###
 
-<p data-importer="text" align="left">I'm Rikza from Jakarta, Indonesia<br>- 🎓 I'm a Software Engineer student<br>- 📚 I'm currently learning Laravel, Web Development, and Mobile Development<br>- 💻 Interested in Web Development, and Software Engineering<br>- 🎯 Aspiring AI Engineer<br>- ⚡ In my free time I love playing game<br>- 🌱 Always learning and building new things</p>
+<p data-importer="text" align="left">I'm Rikza from Jakarta, Indonesia<br>- 🎓 I'm a Software Engineer student<br>- 📚 I'm currently learning Laravel, Web Development, and Mobile Development<br>- 💻 Interested in Web Development, and Software Engineering<br>- 🎯 Aspiring Software Engineer<br>- ⚡ In my free time I love playing game<br>- 🌱 Always learning and building new things</p>
 
 ###
 
